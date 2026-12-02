@@ -2,7 +2,7 @@
 
 import csv
 import re
-from collections.abc import Iterator
+from collections.abc import Generator
 from contextlib import contextmanager
 from dataclasses import dataclass
 from datetime import datetime
@@ -97,7 +97,7 @@ def parse_manual_csv(csv_text: str) -> tuple[ContextUsageObservation, ...]:
 
 
 @contextmanager
-def _bounded_field_sizes() -> Iterator[None]:
+def _bounded_field_sizes() -> Generator[None]:
     with _CSV_FIELD_LIMIT_LOCK:
         previous_limit = csv.field_size_limit()
         try:
