@@ -1,5 +1,22 @@
 # Changelog
 
+## 0.3.3 (2026-12-02)
+
+## What's Changed
+* chore(deps): bump pillow from 12.3.0 to 13.0.0 by @dependabot[bot] in https://github.com/liijamiilmfs/codex-context-monitoring/pull/68
+* chore(deps): bump astral-sh/setup-uv from 10.0.1 to 10.4.0 by @dependabot[bot] in https://github.com/liijamiilmfs/codex-context-monitoring/pull/77
+* chore(deps): bump ruff from 0.16.6 to 0.17.1 by @dependabot[bot] in https://github.com/liijamiilmfs/codex-context-monitoring/pull/64
+* chore(deps): bump pytest-mock from 3.15.1 to 3.16.0 by @dependabot[bot] in https://github.com/liijamiilmfs/codex-context-monitoring/pull/58
+* chore(deps): bump codecov/codecov-action from 7.0.0 to 7.1.1 by @dependabot[bot] in https://github.com/liijamiilmfs/codex-context-monitoring/pull/50
+* chore(deps): bump matplotlib from 3.11.1 to 3.11.2 by @dependabot[bot] in https://github.com/liijamiilmfs/codex-context-monitoring/pull/46
+* ci: align CodeQL action versions and fix contextmanager return type by @liijamiilmfs in https://github.com/liijamiilmfs/codex-context-monitoring/pull/81
+* chore(deps): bump ruff from 0.17.1 to 0.17.6 by @dependabot[bot] in https://github.com/liijamiilmfs/codex-context-monitoring/pull/83
+* chore(deps): update uv-build requirement from <0.13.0,>=0.10.0 to >=0.10.0,<0.14.0 by @dependabot[bot] in https://github.com/liijamiilmfs/codex-context-monitoring/pull/84
+* chore(deps): bump ty from 0.0.78 to 0.0.89 by @dependabot[bot] in https://github.com/liijamiilmfs/codex-context-monitoring/pull/65
+
+
+**Full Changelog**: https://github.com/liijamiilmfs/codex-context-monitoring/compare/v0.3.2...v0.3.3
+
 ## 0.3.2 (2026-09-12)
 
 ## What's Changed
