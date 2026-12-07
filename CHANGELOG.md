@@ -1,5 +1,16 @@
 # Changelog
 
+## 0.3.4 (2026-12-07)
+
+## What's Changed
+* chore(deps): bump ty from 0.0.89 to 1.1.0 by @dependabot[bot] in https://github.com/liijamiilmfs/codex-context-monitoring/pull/86
+* chore(deps): bump pytest-mock from 3.16.0 to 3.17.0 by @dependabot[bot] in https://github.com/liijamiilmfs/codex-context-monitoring/pull/85
+* chore(deps): bump astral-sh/setup-uv from 10.4.0 to 10.4.2 in the minor-patch group by @dependabot[bot] in https://github.com/liijamiilmfs/codex-context-monitoring/pull/88
+* chore(deps): bump pytest from 9.1.1 to 9.2.0 by @dependabot[bot] in https://github.com/liijamiilmfs/codex-context-monitoring/pull/87
+
+
+**Full Changelog**: https://github.com/liijamiilmfs/codex-context-monitoring/compare/v0.3.3...v0.3.4
+
 ## 0.3.3 (2026-12-02)
 
 ## What's Changed
