@@ -1,5 +1,16 @@
 # Changelog
 
+## 0.3.6 (2026-12-21)
+
+## What's Changed
+* chore(deps): bump ruff from 0.17.7 to 0.17.8 by @dependabot[bot] in https://github.com/liijamiilmfs/codex-context-monitoring/pull/94
+* chore(deps): update uv-build requirement from <0.14.0,>=0.10.0 to >=0.10.0,<0.15.0 by @dependabot[bot] in https://github.com/liijamiilmfs/codex-context-monitoring/pull/96
+* chore(deps): bump the minor-patch group with 3 updates by @dependabot[bot] in https://github.com/liijamiilmfs/codex-context-monitoring/pull/97
+* chore(deps): bump ty from 1.4.0 to 1.5.0 by @dependabot[bot] in https://github.com/liijamiilmfs/codex-context-monitoring/pull/95
+
+
+**Full Changelog**: https://github.com/liijamiilmfs/codex-context-monitoring/compare/v0.3.5...v0.3.6
+
 ## 0.3.5 (2026-12-14)
 
 ## What's Changed
