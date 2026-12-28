@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.3.7 (2026-12-28)
+
+## What's Changed
+* chore(deps): bump the minor-patch group with 2 updates by @dependabot[bot] in https://github.com/liijamiilmfs/codex-context-monitoring/pull/99
+
+
+**Full Changelog**: https://github.com/liijamiilmfs/codex-context-monitoring/compare/v0.3.6...v0.3.7
+
 ## 0.3.6 (2026-12-21)
 
 ## What's Changed
